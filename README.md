@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Twitter UI clone project
 
 
@@ -25,3 +26,6 @@ simple twitter UI colning project
 ## License
 Copyright © 2022 sajith-dilshan. All Rights Reserved.
 License under the [MIT](License.txt) License.
+=======
+# twitter-clone-html
+>>>>>>> 6c590d4eb6925391407b2f0219d8cf1e4eaa1af3
